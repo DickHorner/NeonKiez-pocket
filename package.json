@@ -8,7 +8,7 @@
     "assets:hub": "node scripts/import-kenney-hub-tiles.js"
   },
   "dependencies": {
-    "pxt-arcade": "^2.1.28"
+    "pxt-arcade": "^4.2.2"
   },
   "devDependencies": {
     "typescript": "^5.0.0"
